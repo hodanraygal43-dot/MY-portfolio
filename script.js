@@ -1,0 +1,1 @@
+console.log("Thank you for visiting my personal portfolio. Have a great day!");
